@@ -1,0 +1,11 @@
+{
+  "model": "Mistral-7B-Instruct-v0.3",
+  "mode": "PaES-Lite v3 (o_proj+down_proj gating)",
+  "tau_mu": 0.5005,
+  "tau_lam": 0.7789,
+  "baseline_ppl": 14.7217,
+  "paes_lite_ppl": 118.009987,
+  "delta_ppl": 103.288287,
+  "savings_pct": 85.9936,
+  "fidelity_pct": -601.6057
+}

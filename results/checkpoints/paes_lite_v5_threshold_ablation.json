@@ -1,0 +1,74 @@
+[
+  {
+    "config": "Son16 tau=0.5005/0.7789 (mevcut)",
+    "tau_mu": 0.5005,
+    "tau_lam": 0.7789,
+    "ppl": 32.9237,
+    "delta_ppl": 18.202,
+    "savings_pct": 85.0
+  },
+  {
+    "config": "Son16 tau=0.49/0.79",
+    "tau_mu": 0.49,
+    "tau_lam": 0.79,
+    "ppl": 33.1741,
+    "delta_ppl": 18.4524,
+    "savings_pct": 84.51
+  },
+  {
+    "config": "Son16 tau=0.48/0.80",
+    "tau_mu": 0.48,
+    "tau_lam": 0.8,
+    "ppl": 38.8003,
+    "delta_ppl": 24.0786,
+    "savings_pct": 68.91
+  },
+  {
+    "config": "Son16 tau=0.47/0.81",
+    "tau_mu": 0.47,
+    "tau_lam": 0.81,
+    "ppl": 33.2815,
+    "delta_ppl": 18.5598,
+    "savings_pct": 36.66
+  },
+  {
+    "config": "Son16 tau=0.46/0.82",
+    "tau_mu": 0.46,
+    "tau_lam": 0.82,
+    "ppl": 27.6174,
+    "delta_ppl": 12.8957,
+    "savings_pct": 18.12
+  },
+  {
+    "config": "Son16 tau=0.45/0.83",
+    "tau_mu": 0.45,
+    "tau_lam": 0.83,
+    "ppl": 27.2833,
+    "delta_ppl": 12.5616,
+    "savings_pct": 9.12
+  },
+  {
+    "config": "Son16 tau=0.40/0.85",
+    "tau_mu": 0.4,
+    "tau_lam": 0.85,
+    "ppl": 19.044,
+    "delta_ppl": 4.3223,
+    "savings_pct": 2.94
+  },
+  {
+    "config": "Son12 tau=0.5005/0.7789",
+    "tau_mu": 0.5005,
+    "tau_lam": 0.7789,
+    "ppl": 37.5281,
+    "delta_ppl": 22.8064,
+    "savings_pct": 85.0
+  },
+  {
+    "config": "Son8 tau=0.5005/0.7789",
+    "tau_mu": 0.5005,
+    "tau_lam": 0.7789,
+    "ppl": 54.2235,
+    "delta_ppl": 39.5018,
+    "savings_pct": 84.97
+  }
+]
