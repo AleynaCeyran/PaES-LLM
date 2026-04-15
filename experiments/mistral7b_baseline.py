@@ -25,8 +25,8 @@ from transformers import AutoTokenizer, AutoModelForCausalLM
 from datasets import load_dataset
 
 # ── Konfigürasyon ─────────────────────────────────────────────────────────
-MODEL_NAME   = "/home/aley/models/Mistral-7B-transformers"
-DEVICE       = "cpu"  # RTX 3050 4GB VRAM — 7B model için yetersiz
+MODEL_NAME   = "/workspace/Mistral-7B"
+DEVICE       = "cuda" if torch.cuda.is_available() else "cpu"  # RTX 3050 4GB VRAM — 7B model için yetersiz
 N_PPL        = 200    # WikiText-2 PPL için örnek sayısı
 N_MMLU       = 200    # MMLU soru sayısı (hızlı ön test)
 N_HELLASWAG  = 200    # HellaSwag örnek sayısı
