@@ -1,0 +1,67 @@
+{
+  "model": "Mistral-7B",
+  "tau_mu": 0.5005,
+  "tau_lam": 0.7789,
+  "state_distribution": {
+    "TRUE": 25.9,
+    "FALSE": 57.7,
+    "BOTH": 9.1,
+    "NONE": 7.2
+  },
+  "interpretability": {
+    "stopword": {
+      "n": 5412,
+      "state_pct": {
+        "TRUE": 0.018477457501847747,
+        "FALSE": 99.81522542498152,
+        "BOTH": 0.0,
+        "NONE": 0.1662971175166297
+      }
+    },
+    "punctuation": {
+      "n": 500,
+      "state_pct": {
+        "TRUE": 0.0,
+        "FALSE": 100.0,
+        "BOTH": 0.0,
+        "NONE": 0.0
+      }
+    },
+    "content_word": {
+      "n": 8424,
+      "state_pct": {
+        "TRUE": 34.36609686609687,
+        "FALSE": 33.47578347578348,
+        "BOTH": 7.264957264957266,
+        "NONE": 24.89316239316239
+      }
+    },
+    "proper_noun": {
+      "n": 2227,
+      "state_pct": {
+        "TRUE": 48.585541086663675,
+        "FALSE": 18.904355635383922,
+        "BOTH": 7.498877413560844,
+        "NONE": 25.011225864391555
+      }
+    },
+    "number": {
+      "n": 1757,
+      "state_pct": {
+        "TRUE": 0.0,
+        "FALSE": 100.0,
+        "BOTH": 0.0,
+        "NONE": 0.0
+      }
+    },
+    "short_token": {
+      "n": 4244,
+      "state_pct": {
+        "TRUE": 3.016022620169651,
+        "FALSE": 72.47879359095192,
+        "BOTH": 0.23562676720075398,
+        "NONE": 24.269557021677663
+      }
+    }
+  }
+}
