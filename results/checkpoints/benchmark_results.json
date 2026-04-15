@@ -1,0 +1,19 @@
+{
+  "model": "Mistral-7B-Instruct-v0.3",
+  "paes_config": "PaES-Lite, son 16 katman, tau_mu=0.5005, tau_lam=0.7789",
+  "mmlu": {
+    "baseline": 43.8,
+    "paes_lite": 34.0,
+    "delta": -9.8
+  },
+  "hellaswag": {
+    "baseline": 60.3,
+    "paes_lite": 52.4,
+    "delta": -7.9
+  },
+  "arc_challenge": {
+    "baseline": 59.2,
+    "paes_lite": 45.4,
+    "delta": -13.8
+  }
+}
