@@ -1,0 +1,40 @@
+{
+  "model": "Mistral-7B",
+  "mode": "PaES-Full v4 (soft, PPL-only)",
+  "baseline_ppl": 14.7217,
+  "best_ppl": 15.8837,
+  "best_delta_ppl": 1.162,
+  "best_savings_pct": 47.68,
+  "train_log": [
+    {
+      "epoch": 1,
+      "eval_ppl": 15.886,
+      "delta_ppl": 1.1643,
+      "savings_pct": 47.68
+    },
+    {
+      "epoch": 2,
+      "eval_ppl": 15.8849,
+      "delta_ppl": 1.1632,
+      "savings_pct": 47.68
+    },
+    {
+      "epoch": 3,
+      "eval_ppl": 15.884,
+      "delta_ppl": 1.1623,
+      "savings_pct": 47.68
+    },
+    {
+      "epoch": 4,
+      "eval_ppl": 15.8837,
+      "delta_ppl": 1.162,
+      "savings_pct": 47.68
+    },
+    {
+      "epoch": 5,
+      "eval_ppl": 15.8837,
+      "delta_ppl": 1.162,
+      "savings_pct": 47.68
+    }
+  ]
+}
