@@ -1,0 +1,19 @@
+{
+  "model": "Mistral-7B-Instruct-v0.3",
+  "paes_config": "PaES-Full v4 soft gating, son 16 katman",
+  "mmlu": {
+    "baseline": 43.8,
+    "paes_full_v4": 41.5,
+    "delta": -2.3
+  },
+  "hellaswag": {
+    "baseline": 60.3,
+    "paes_full_v4": 57.5,
+    "delta": -2.8
+  },
+  "arc_challenge": {
+    "baseline": 59.2,
+    "paes_full_v4": 55.8,
+    "delta": -3.4
+  }
+}
