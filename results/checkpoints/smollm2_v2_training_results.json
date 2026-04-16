@@ -1,0 +1,39 @@
+{
+  "model": "SmolLM2-1.7B",
+  "baseline_ppl": 18.79267204860591,
+  "best_ppl": 20.6439,
+  "best_delta_ppl": 1.8512,
+  "best_savings_pct": 33.8,
+  "train_log": [
+    {
+      "epoch": 1,
+      "eval_ppl": 22.2207,
+      "delta_ppl": 3.4281,
+      "savings_pct": 31.19
+    },
+    {
+      "epoch": 2,
+      "eval_ppl": 21.0092,
+      "delta_ppl": 2.2165,
+      "savings_pct": 33.43
+    },
+    {
+      "epoch": 3,
+      "eval_ppl": 21.1146,
+      "delta_ppl": 2.3219,
+      "savings_pct": 33.49
+    },
+    {
+      "epoch": 4,
+      "eval_ppl": 20.7275,
+      "delta_ppl": 1.9348,
+      "savings_pct": 33.84
+    },
+    {
+      "epoch": 5,
+      "eval_ppl": 20.6439,
+      "delta_ppl": 1.8512,
+      "savings_pct": 33.8
+    }
+  ]
+}
