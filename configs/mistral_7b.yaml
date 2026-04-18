@@ -1,0 +1,18 @@
+model:
+  name: Mistral-7B-Instruct-v0.3
+  path: mistralai/Mistral-7B-Instruct-v0.3
+  n_params_M: 7248
+  n_layers: 32
+  hidden_size: 4096
+
+gating:
+  gated_layers: [16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+  mode: soft
+
+training:
+  lr: 5.0e-4
+  n_epochs: 5
+  n_train: 2000
+  n_eval: 200
+  max_length: 128
+  weight_decay: 1.0e-4

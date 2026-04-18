@@ -1,11 +1,6 @@
-
-!results/figures/fig5_competitor_comparison.png
-!results/figures/fig6_belnap_state_distribution.png
-
-!results/figures/fig5_competitor_comparison.png
-!results/figures/fig6_belnap_state_distribution.png
+*.log
 __pycache__/
 *.pyc
-results/checkpoints/
-!results/checkpoints/*.json
-*.log
+.ipynb_checkpoints/
+results/tables/
+*.pt

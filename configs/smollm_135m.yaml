@@ -1,0 +1,18 @@
+model:
+  name: SmolLM-135M
+  path: HuggingFaceTB/SmolLM-135M
+  n_params_M: 135
+  n_layers: 30
+  hidden_size: 576
+
+gating:
+  gated_layers: [15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29]
+  mode: soft
+
+training:
+  lr: 1.0e-3
+  n_epochs: 5
+  n_train: 2000
+  n_eval: 200
+  max_length: 128
+  weight_decay: 1.0e-4
