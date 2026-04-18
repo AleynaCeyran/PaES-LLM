@@ -16,7 +16,7 @@ ARC           : Grade-school science questions (500 questions, hard partition).
 
 Output
 
-results/tables/benchmark_paes_full_v4_results.json
+results/tables/benchmark_paes_full_results.json
 
 Usage
 
@@ -280,7 +280,7 @@ def main() -> None:
             "delta":       round(p_arc - b_arc, 2),
         },
     }
-    out_path = os.path.join(TABLE_DIR, "benchmark_paes_full_v4_results.json")
+    out_path = os.path.join(TABLE_DIR, "benchmark_paes_full_results.json")
     with open(out_path, "w") as f:
         json.dump(results, f, indent=2)
     print(f"\nResults written to {out_path}")

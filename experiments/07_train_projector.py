@@ -15,8 +15,8 @@ Justification document, Theorem 2: optimality of the soft-gating update.
 
 Output
 
-results/checkpoints/paes_full_projectors_v4.pt
-results/tables/paes_full_v4_training_results.json
+results/checkpoints/paes_full_projectors.pt
+results/tables/paes_full_training_results.json
 
 Usage
 
@@ -289,7 +289,7 @@ def main() -> None:
         "best_savings_pct": best["savings_pct"],
         "train_log":        train_log,
     }
-    out_path = os.path.join(OUTPUT_DIR, "paes_full_v4_training_results.json")
+    out_path = os.path.join(OUTPUT_DIR, "paes_full_training_results.json")
     with open(out_path, "w") as f:
         json.dump(results, f, indent=2)
     print(f"\nResults written to {out_path}")

@@ -17,7 +17,7 @@ Mistral-7B   : 7248M parameters, 32 layers, D=4096
 
 Output
 ------
-results/tables/scaling_final_results.json
+results/tables/scaling_results.json
 
 Usage
 -----
@@ -217,7 +217,7 @@ def main() -> None:
             f" {r['savings_pct']:>8.2f}%"
         )
 
-    out_path = os.path.join(TABLE_DIR, "scaling_final_results.json")
+    out_path = os.path.join(TABLE_DIR, "scaling_results.json")
     with open(out_path, "w") as f:
         json.dump(results, f, indent=2)
     print(f"\nResults written to {out_path}")

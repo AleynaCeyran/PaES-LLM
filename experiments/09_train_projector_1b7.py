@@ -14,7 +14,7 @@ Architecture document, Section 3: learned projector W^(l).
 
 Output
 
-results/checkpoints/smollm2_projectors_v2.pt
+results/checkpoints/smollm2_projectors_.pt
 results/tables/smollm2_training_results.json
 
 Usage
