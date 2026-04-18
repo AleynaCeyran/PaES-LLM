@@ -94,7 +94,7 @@ def make_capture_hook(layer_hiddens: dict, l: int):
 def make_out_hook(gating_coeffs: dict, l: int):
     def hook(module, input, output):
         if l in gating_coeffs:
-            return output * gating_coeffs[l].to(output.dtype).unsqueeze(-1)
+            return output * gating_coeffs[l].to(output.device).to(output.dtype).unsqueeze(-1)
         return output
     return hook
 
