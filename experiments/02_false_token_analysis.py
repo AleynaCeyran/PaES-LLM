@@ -34,15 +34,15 @@ from typing import Dict, List, Set, Tuple
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-MODEL_NAME     = "HuggingFaceTB/SmolLM-135M"
+MODEL_NAME     = "/workspace/Mistral-7B"
 AUTO_CALIBRATE = True
-TAU_MU         = 0.530
-TAU_LAM        = 0.783
+TAU_MU         = 0.5005
+TAU_LAM        = 0.7789
 TAU_MU_PCTILE  = 67
 TAU_LAM_PCTILE = 33
-N_SAMPLES      = 50
-MAX_LENGTH     = 64
-DEVICE         = "cpu"
+N_SAMPLES      = 200
+MAX_LENGTH     = 128
+DEVICE         = "cuda"
 OUTPUT_DIR     = "results/tables"
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 

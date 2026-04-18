@@ -1,0 +1,92 @@
+{
+  "model": "Mistral-7B-Instruct-v0.3",
+  "tau_mu": 0.500466823442238,
+  "tau_lam": 0.7789054663996925,
+  "n_samples": 200,
+  "state_distribution": {
+    "TRUE": {
+      "count": 4106,
+      "pct": 17.48
+    },
+    "FALSE": {
+      "count": 14896,
+      "pct": 63.43
+    },
+    "BOTH": {
+      "count": 789,
+      "pct": 3.36
+    },
+    "NONE": {
+      "count": 3693,
+      "pct": 15.73
+    }
+  },
+  "interpretability": {
+    "stopword": {
+      "n": 5461,
+      "state_pct": {
+        "TRUE": 0.018311664530305805,
+        "FALSE": 98.18714521149973,
+        "BOTH": 0.0,
+        "NONE": 1.794543123969969
+      },
+      "mu_mean": 0.5003,
+      "lambda_mean": 0.8162
+    },
+    "punctuation": {
+      "n": 500,
+      "state_pct": {
+        "TRUE": 0.0,
+        "FALSE": 100.0,
+        "BOTH": 0.0,
+        "NONE": 0.0
+      },
+      "mu_mean": 0.5004,
+      "lambda_mean": 0.8023
+    },
+    "content_word": {
+      "n": 8536,
+      "state_pct": {
+        "TRUE": 33.91518275538894,
+        "FALSE": 34.559512652296156,
+        "BOTH": 7.169634489222118,
+        "NONE": 24.355670103092784
+      },
+      "mu_mean": 0.5005,
+      "lambda_mean": 0.7814
+    },
+    "proper_noun": {
+      "n": 2142,
+      "state_pct": {
+        "TRUE": 50.513538748832865,
+        "FALSE": 19.00093370681606,
+        "BOTH": 7.796451914098973,
+        "NONE": 22.689075630252102
+      },
+      "mu_mean": 0.5005,
+      "lambda_mean": 0.7784
+    },
+    "number": {
+      "n": 1757,
+      "state_pct": {
+        "TRUE": 0.0,
+        "FALSE": 100.0,
+        "BOTH": 0.0,
+        "NONE": 0.0
+      },
+      "mu_mean": 0.5003,
+      "lambda_mean": 0.7984
+    },
+    "short_token": {
+      "n": 4168,
+      "state_pct": {
+        "TRUE": 3.071017274472169,
+        "FALSE": 71.97696737044146,
+        "BOTH": 0.23992322456813817,
+        "NONE": 24.712092130518233
+      },
+      "mu_mean": 0.5004,
+      "lambda_mean": 0.7836
+    }
+  }
+}
