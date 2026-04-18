@@ -1,0 +1,70 @@
+{
+  "cross_domain": [
+    {
+      "domain": "wikitext2",
+      "baseline_ppl": 13.1946,
+      "paes_ppl": 32.8792,
+      "delta_ppl": 19.6846,
+      "savings_pct": 85.0
+    },
+    {
+      "domain": "gsm8k",
+      "baseline_ppl": 4.6206,
+      "paes_ppl": 8.8396,
+      "delta_ppl": 4.219,
+      "savings_pct": 85.0
+    },
+    {
+      "domain": "python_code",
+      "baseline_ppl": 1.5491,
+      "paes_ppl": 5.0327,
+      "delta_ppl": 3.4837,
+      "savings_pct": 85.0
+    },
+    {
+      "domain": "multilingual",
+      "baseline_ppl": 7.9914,
+      "paes_ppl": 69.2697,
+      "delta_ppl": 61.2783,
+      "savings_pct": 85.0
+    }
+  ],
+  "length_sensitivity": [
+    {
+      "max_length": 32,
+      "baseline_ppl": 32.6344,
+      "paes_ppl": 78.1958,
+      "delta_ppl": 45.5615,
+      "savings_pct": 85.0
+    },
+    {
+      "max_length": 64,
+      "baseline_ppl": 17.6996,
+      "paes_ppl": 44.0672,
+      "delta_ppl": 26.3677,
+      "savings_pct": 85.0
+    },
+    {
+      "max_length": 128,
+      "baseline_ppl": 11.9695,
+      "paes_ppl": 29.842,
+      "delta_ppl": 17.8725,
+      "savings_pct": 85.0
+    },
+    {
+      "max_length": 256,
+      "baseline_ppl": 9.3191,
+      "paes_ppl": 23.5301,
+      "delta_ppl": 14.211,
+      "savings_pct": 85.0
+    }
+  ],
+  "consistency": {
+    "savings_per_run": [
+      0.849976,
+      0.849976,
+      0.849976
+    ],
+    "is_deterministic": true
+  }
+}
