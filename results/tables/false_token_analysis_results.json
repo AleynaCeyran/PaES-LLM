@@ -1,0 +1,168 @@
+{
+  "config": {
+    "model": "/workspace/Mistral-7B",
+    "tau_mu_used": 0.500466935579199,
+    "tau_lam_used": 0.778894213803646,
+    "auto_calibrate": true,
+    "n_samples": 50
+  },
+  "false_token_analysis": {
+    "state_counts": {
+      "FALSE": 2915,
+      "TRUE": 1372,
+      "NONE": 402,
+      "BOTH": 410
+    },
+    "total_tokens": 5099,
+    "false_token_count": 2915,
+    "false_unique_ids": 357,
+    "baseline_ppl": 16.7352,
+    "masked_ppl": 1359.3466,
+    "delta_ppl": 1342.6114,
+    "verdict": "inconclusive \u2014 delta PPL=1342.61 exceeds expected range",
+    "false_by_category": {
+      "content_word": 1809,
+      "short_token": 839,
+      "punctuation": 24,
+      "number": 201,
+      "stopword": 42
+    },
+    "tau_mu_used": 0.500466935579199,
+    "tau_lam_used": 0.778894213803646
+  },
+  "interpretability": {
+    "stopword": {
+      "n": 44,
+      "state_pct": {
+        "TRUE": 2.272727272727273,
+        "FALSE": 95.45454545454545,
+        "BOTH": 2.272727272727273,
+        "NONE": 0.0
+      },
+      "mu_mean": 0.5003,
+      "lambda_mean": 0.7921
+    },
+    "punctuation": {
+      "n": 46,
+      "state_pct": {
+        "TRUE": 0.0,
+        "FALSE": 52.17391304347826,
+        "BOTH": 47.82608695652174,
+        "NONE": 0.0
+      },
+      "mu_mean": 0.5004,
+      "lambda_mean": 0.8016
+    },
+    "content_word": {
+      "n": 3704,
+      "state_pct": {
+        "TRUE": 36.04211663066955,
+        "FALSE": 48.83909287257019,
+        "BOTH": 9.422246220302375,
+        "NONE": 5.6965442764578835
+      },
+      "mu_mean": 0.5004,
+      "lambda_mean": 0.791
+    },
+    "number": {
+      "n": 201,
+      "state_pct": {
+        "TRUE": 0.0,
+        "FALSE": 100.0,
+        "BOTH": 0.0,
+        "NONE": 0.0
+      },
+      "mu_mean": 0.5003,
+      "lambda_mean": 0.796
+    },
+    "short_token": {
+      "n": 1104,
+      "state_pct": {
+        "TRUE": 3.260869565217391,
+        "FALSE": 75.9963768115942,
+        "BOTH": 3.4420289855072466,
+        "NONE": 17.30072463768116
+      },
+      "mu_mean": 0.5004,
+      "lambda_mean": 0.7904
+    }
+  },
+  "attention_redistribution": {
+    "avg_false_attn_pct": 94.12,
+    "avg_true_attn_pct": 3.71,
+    "avg_false_frac_pct": 59.3834,
+    "n_texts_analyzed": 10,
+    "details": [
+      {
+        "attn_to_false_pct": 97.71,
+        "attn_to_true_pct": 1.13,
+        "n_false_tokens": 76,
+        "n_true_tokens": 31,
+        "seq_len": 128
+      },
+      {
+        "attn_to_false_pct": 92.28,
+        "attn_to_true_pct": 5.94,
+        "n_false_tokens": 76,
+        "n_true_tokens": 31,
+        "seq_len": 128
+      },
+      {
+        "attn_to_false_pct": 94.19,
+        "attn_to_true_pct": 3.69,
+        "n_false_tokens": 76,
+        "n_true_tokens": 31,
+        "seq_len": 128
+      },
+      {
+        "attn_to_false_pct": 91.57,
+        "attn_to_true_pct": 5.09,
+        "n_false_tokens": 76,
+        "n_true_tokens": 31,
+        "seq_len": 128
+      },
+      {
+        "attn_to_false_pct": 94.09,
+        "attn_to_true_pct": 4.24,
+        "n_false_tokens": 76,
+        "n_true_tokens": 31,
+        "seq_len": 128
+      },
+      {
+        "attn_to_false_pct": 95.19,
+        "attn_to_true_pct": 2.7,
+        "n_false_tokens": 76,
+        "n_true_tokens": 31,
+        "seq_len": 128
+      },
+      {
+        "attn_to_false_pct": 94.98,
+        "attn_to_true_pct": 3.47,
+        "n_false_tokens": 76,
+        "n_true_tokens": 31,
+        "seq_len": 128
+      },
+      {
+        "attn_to_false_pct": 92.88,
+        "attn_to_true_pct": 4.41,
+        "n_false_tokens": 76,
+        "n_true_tokens": 31,
+        "seq_len": 128
+      },
+      {
+        "attn_to_false_pct": 93.93,
+        "attn_to_true_pct": 2.25,
+        "n_false_tokens": 76,
+        "n_true_tokens": 31,
+        "seq_len": 128
+      },
+      {
+        "attn_to_false_pct": 94.38,
+        "attn_to_true_pct": 4.18,
+        "n_false_tokens": 66,
+        "n_true_tokens": 25,
+        "seq_len": 111
+      }
+    ]
+  }
+}
