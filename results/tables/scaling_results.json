@@ -1,0 +1,26 @@
+[
+  {
+    "model": "SmolLM-135M",
+    "n_params_M": 135,
+    "baseline_ppl": 36.0948,
+    "paes_full_ppl": 35.0573,
+    "delta_ppl": -1.0374,
+    "savings_pct": 8.44
+  },
+  {
+    "model": "SmolLM2-1.7B",
+    "n_params_M": 1700,
+    "baseline_ppl": 18.8014,
+    "paes_full_ppl": 18.5072,
+    "delta_ppl": -0.2942,
+    "savings_pct": 6.88
+  },
+  {
+    "model": "Mistral-7B",
+    "n_params_M": 7248,
+    "baseline_ppl": 14.0508,
+    "paes_full_ppl": 15.1171,
+    "delta_ppl": 1.0662,
+    "savings_pct": 50.44
+  }
+]
