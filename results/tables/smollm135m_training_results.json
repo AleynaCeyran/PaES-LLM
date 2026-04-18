@@ -1,0 +1,39 @@
+{
+  "model": "SmolLM-135M",
+  "baseline_ppl": 36.09667532457309,
+  "best_ppl": 35.0596,
+  "best_delta_ppl": -1.0371,
+  "best_savings_pct": 8.44,
+  "train_log": [
+    {
+      "epoch": 1,
+      "eval_ppl": 36.6962,
+      "delta_ppl": 0.5995,
+      "savings_pct": 8.13
+    },
+    {
+      "epoch": 2,
+      "eval_ppl": 35.5961,
+      "delta_ppl": -0.5005,
+      "savings_pct": 8.12
+    },
+    {
+      "epoch": 3,
+      "eval_ppl": 35.1872,
+      "delta_ppl": -0.9095,
+      "savings_pct": 8.06
+    },
+    {
+      "epoch": 4,
+      "eval_ppl": 35.0756,
+      "delta_ppl": -1.0211,
+      "savings_pct": 8.41
+    },
+    {
+      "epoch": 5,
+      "eval_ppl": 35.0596,
+      "delta_ppl": -1.0371,
+      "savings_pct": 8.44
+    }
+  ]
+}
