@@ -1,0 +1,177 @@
+{
+  "config": {
+    "model": "HuggingFaceTB/SmolLM-135M",
+    "tau_mu_used": 0.532393137197955,
+    "tau_lam_used": 0.7791468074805237,
+    "auto_calibrate": true,
+    "n_samples": 50
+  },
+  "false_token_analysis": {
+    "state_counts": {
+      "FALSE": 1417,
+      "BOTH": 607,
+      "TRUE": 533,
+      "NONE": 453
+    },
+    "total_tokens": 3010,
+    "false_token_count": 1417,
+    "false_unique_ids": 413,
+    "baseline_ppl": 45.6732,
+    "masked_ppl": 48924.2652,
+    "delta_ppl": 48878.592,
+    "verdict": "inconclusive \u2014 delta PPL=48878.59 exceeds expected range",
+    "false_by_category": {
+      "proper_noun": 1336,
+      "short_token": 57,
+      "number": 24
+    },
+    "tau_mu_used": 0.532393137197955,
+    "tau_lam_used": 0.7791468074805237
+  },
+  "interpretability": {
+    "stopword": {
+      "n": 16,
+      "state_pct": {
+        "TRUE": 81.25,
+        "FALSE": 0.0,
+        "BOTH": 18.75,
+        "NONE": 0.0
+      },
+      "mu_mean": 0.5345,
+      "lambda_mean": 0.778
+    },
+    "punctuation": {
+      "n": 32,
+      "state_pct": {
+        "TRUE": 6.25,
+        "FALSE": 0.0,
+        "BOTH": 93.75,
+        "NONE": 0.0
+      },
+      "mu_mean": 0.5352,
+      "lambda_mean": 0.7829
+    },
+    "content_word": {
+      "n": 109,
+      "state_pct": {
+        "TRUE": 19.26605504587156,
+        "FALSE": 0.0,
+        "BOTH": 80.73394495412845,
+        "NONE": 0.0
+      },
+      "mu_mean": 0.5388,
+      "lambda_mean": 0.7854
+    },
+    "proper_noun": {
+      "n": 2545,
+      "state_pct": {
+        "TRUE": 19.017681728880156,
+        "FALSE": 52.4950884086444,
+        "BOTH": 15.12770137524558,
+        "NONE": 13.359528487229863
+      },
+      "mu_mean": 0.5307,
+      "lambda_mean": 0.7819
+    },
+    "number": {
+      "n": 138,
+      "state_pct": {
+        "TRUE": 0.0,
+        "FALSE": 17.391304347826086,
+        "BOTH": 1.4492753623188406,
+        "NONE": 81.15942028985508
+      },
+      "mu_mean": 0.5288,
+      "lambda_mean": 0.7764
+    },
+    "short_token": {
+      "n": 170,
+      "state_pct": {
+        "TRUE": 7.647058823529412,
+        "FALSE": 33.52941176470588,
+        "BOTH": 58.235294117647065,
+        "NONE": 0.5882352941176471
+      },
+      "mu_mean": 0.5358,
+      "lambda_mean": 0.7868
+    }
+  },
+  "attention_redistribution": {
+    "avg_false_attn_pct": 55.278,
+    "avg_true_attn_pct": 11.221,
+    "avg_false_frac_pct": 48.4375,
+    "n_texts_analyzed": 10,
+    "details": [
+      {
+        "attn_to_false_pct": 53.19,
+        "attn_to_true_pct": 12.37,
+        "n_false_tokens": 31,
+        "n_true_tokens": 7,
+        "seq_len": 64
+      },
+      {
+        "attn_to_false_pct": 56.04,
+        "attn_to_true_pct": 11.02,
+        "n_false_tokens": 31,
+        "n_true_tokens": 7,
+        "seq_len": 64
+      },
+      {
+        "attn_to_false_pct": 56.29,
+        "attn_to_true_pct": 10.23,
+        "n_false_tokens": 31,
+        "n_true_tokens": 7,
+        "seq_len": 64
+      },
+      {
+        "attn_to_false_pct": 56.98,
+        "attn_to_true_pct": 10.91,
+        "n_false_tokens": 31,
+        "n_true_tokens": 7,
+        "seq_len": 64
+      },
+      {
+        "attn_to_false_pct": 55.63,
+        "attn_to_true_pct": 11.11,
+        "n_false_tokens": 31,
+        "n_true_tokens": 7,
+        "seq_len": 64
+      },
+      {
+        "attn_to_false_pct": 53.54,
+        "attn_to_true_pct": 12.14,
+        "n_false_tokens": 31,
+        "n_true_tokens": 7,
+        "seq_len": 64
+      },
+      {
+        "attn_to_false_pct": 56.23,
+        "attn_to_true_pct": 10.85,
+        "n_false_tokens": 31,
+        "n_true_tokens": 7,
+        "seq_len": 64
+      },
+      {
+        "attn_to_false_pct": 54.47,
+        "attn_to_true_pct": 12.2,
+        "n_false_tokens": 31,
+        "n_true_tokens": 7,
+        "seq_len": 64
+      },
+      {
+        "attn_to_false_pct": 56.8,
+        "attn_to_true_pct": 9.91,
+        "n_false_tokens": 31,
+        "n_true_tokens": 7,
+        "seq_len": 64
+      },
+      {
+        "attn_to_false_pct": 53.61,
+        "attn_to_true_pct": 11.47,
+        "n_false_tokens": 31,
+        "n_true_tokens": 7,
+        "seq_len": 64
+      }
+    ]
+  }
+}
