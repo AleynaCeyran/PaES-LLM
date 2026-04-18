@@ -248,7 +248,7 @@ def main() -> None:
     print(f"  PaES-Full: {p_hella:.2f}%  (delta={p_hella - b_hella:+.2f}%)\n")
 
     print(f"(3) ARC  ({N_ARC} questions, hard partition)")
-    ds_arc = list(load_dataset("allenai/ai2_arc", "ARC-Hard", split="test"))[:N_ARC]
+    ds_arc = list(load_dataset("allenai/ai2_arc", "ARC-Challenge", split="test"))[:N_ARC]
     b_arc  = evaluate_benchmark(model, tokenizer, projectors, GATED_LAYERS,
                                  ds_arc, arc_fn, False, MAX_LENGTH)
     p_arc  = evaluate_benchmark(model, tokenizer, projectors, GATED_LAYERS,

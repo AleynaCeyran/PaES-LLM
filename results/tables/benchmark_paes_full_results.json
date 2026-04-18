@@ -1,0 +1,19 @@
+{
+  "model": "Mistral-7B-Instruct-v0.3",
+  "paes_config": "PaES-Full soft gating, layers 16-31",
+  "mmlu": {
+    "baseline": 43.8,
+    "paes_full": 42.2,
+    "delta": -1.6
+  },
+  "hellaswag": {
+    "baseline": 60.3,
+    "paes_full": 56.7,
+    "delta": -3.6
+  },
+  "arc": {
+    "baseline": 59.2,
+    "paes_full": 56.2,
+    "delta": -3.0
+  }
+}
