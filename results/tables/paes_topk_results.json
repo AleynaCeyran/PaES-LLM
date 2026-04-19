@@ -1,0 +1,102 @@
+{
+  "model": "Mistral-7B-Instruct-v0.3",
+  "mode": "PaES-TopK Curriculum (hard constraint)",
+  "curriculum_k": {
+    "1": 0.5,
+    "2": 0.5,
+    "3": 0.5,
+    "4": 0.3,
+    "5": 0.3,
+    "6": 0.3,
+    "7": 0.3,
+    "8": 0.15,
+    "9": 0.15,
+    "10": 0.15
+  },
+  "baseline_ppl": 14.055457972249265,
+  "best_ppl": 14.5659,
+  "best_delta_ppl": 0.5105,
+  "best_savings_pct": 50.11,
+  "train_log": [
+    {
+      "epoch": 1,
+      "k_frac": 0.5,
+      "target_savings": 0.5,
+      "eval_ppl": 14.5659,
+      "delta_ppl": 0.5105,
+      "savings_pct": 50.11
+    },
+    {
+      "epoch": 2,
+      "k_frac": 0.5,
+      "target_savings": 0.5,
+      "eval_ppl": 14.5659,
+      "delta_ppl": 0.5105,
+      "savings_pct": 50.11
+    },
+    {
+      "epoch": 3,
+      "k_frac": 0.5,
+      "target_savings": 0.5,
+      "eval_ppl": 14.5659,
+      "delta_ppl": 0.5105,
+      "savings_pct": 50.11
+    },
+    {
+      "epoch": 4,
+      "k_frac": 0.3,
+      "target_savings": 0.7,
+      "eval_ppl": 18.0849,
+      "delta_ppl": 4.0295,
+      "savings_pct": 70.4
+    },
+    {
+      "epoch": 5,
+      "k_frac": 0.3,
+      "target_savings": 0.7,
+      "eval_ppl": 18.0849,
+      "delta_ppl": 4.0295,
+      "savings_pct": 70.4
+    },
+    {
+      "epoch": 6,
+      "k_frac": 0.3,
+      "target_savings": 0.7,
+      "eval_ppl": 18.0849,
+      "delta_ppl": 4.0295,
+      "savings_pct": 70.4
+    },
+    {
+      "epoch": 7,
+      "k_frac": 0.3,
+      "target_savings": 0.7,
+      "eval_ppl": 18.0849,
+      "delta_ppl": 4.0295,
+      "savings_pct": 70.4
+    },
+    {
+      "epoch": 8,
+      "k_frac": 0.15,
+      "target_savings": 0.85,
+      "eval_ppl": 33.4743,
+      "delta_ppl": 19.4188,
+      "savings_pct": 85.32
+    },
+    {
+      "epoch": 9,
+      "k_frac": 0.15,
+      "target_savings": 0.85,
+      "eval_ppl": 33.4743,
+      "delta_ppl": 19.4188,
+      "savings_pct": 85.32
+    },
+    {
+      "epoch": 10,
+      "k_frac": 0.15,
+      "target_savings": 0.85,
+      "eval_ppl": 33.4743,
+      "delta_ppl": 19.4188,
+      "savings_pct": 85.32
+    }
+  ]
+}
