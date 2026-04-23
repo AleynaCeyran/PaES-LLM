@@ -1,0 +1,39 @@
+{
+  "model": "OPT-6.7B",
+  "baseline_ppl": 25.58087679780019,
+  "best_ppl": 21.4943,
+  "best_delta_ppl": -4.0866,
+  "best_savings_pct": 13.96,
+  "train_log": [
+    {
+      "epoch": 1,
+      "eval_ppl": 21.6332,
+      "delta_ppl": -3.9476,
+      "savings_pct": 11.94
+    },
+    {
+      "epoch": 2,
+      "eval_ppl": 21.4943,
+      "delta_ppl": -4.0866,
+      "savings_pct": 13.96
+    },
+    {
+      "epoch": 3,
+      "eval_ppl": 21.5426,
+      "delta_ppl": -4.0382,
+      "savings_pct": 15.87
+    },
+    {
+      "epoch": 4,
+      "eval_ppl": 21.5361,
+      "delta_ppl": -4.0448,
+      "savings_pct": 16.19
+    },
+    {
+      "epoch": 5,
+      "eval_ppl": 21.6192,
+      "delta_ppl": -3.9617,
+      "savings_pct": 16.86
+    }
+  ]
+}
