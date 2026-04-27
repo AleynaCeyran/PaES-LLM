@@ -1,0 +1,42 @@
+{
+  "model": "Mistral-7B-Instruct-v0.3",
+  "baseline_ppl": 14.0508,
+  "ratios": [
+    {
+      "ratio": 0.1,
+      "ppl": 1209.7381,
+      "delta_ppl": 1195.6872,
+      "savings_pct": 10.0
+    },
+    {
+      "ratio": 0.2,
+      "ppl": 1179.9519,
+      "delta_ppl": 1165.9011,
+      "savings_pct": 20.0
+    },
+    {
+      "ratio": 0.3,
+      "ppl": 1172.0222,
+      "delta_ppl": 1157.9713,
+      "savings_pct": 30.0
+    },
+    {
+      "ratio": 0.5,
+      "ppl": 1173.2638,
+      "delta_ppl": 1159.213,
+      "savings_pct": 50.0
+    },
+    {
+      "ratio": 0.7,
+      "ppl": 1171.0008,
+      "delta_ppl": 1156.9499,
+      "savings_pct": 70.0
+    },
+    {
+      "ratio": 0.9,
+      "ppl": 777.4453,
+      "delta_ppl": 763.3944,
+      "savings_pct": 90.0
+    }
+  ]
+}
